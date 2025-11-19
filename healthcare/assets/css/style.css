@@ -1,0 +1,92 @@
+/* ================================
+   Smart Healthcare - Global Styles
+   ================================ */
+
+body {
+  background: linear-gradient(135deg, #007bff, #6c63ff);
+  font-family: 'Poppins', sans-serif;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0;
+}
+
+/* ================================
+   Login & Register Container
+   ================================ */
+
+.auth-container {
+  background: #fff;
+  padding: 40px;
+  border-radius: 15px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+  width: 400px;
+}
+
+.auth-container h2 {
+  text-align: center;
+  margin-bottom: 25px;
+  color: #333;
+  font-weight: 600;
+}
+
+/* ================================
+   Form Styles
+   ================================ */
+
+.form-control,
+.form-select {
+  border-radius: 8px;
+}
+
+.btn-primary {
+  width: 100%;
+  border-radius: 8px;
+  font-weight: 600;
+  background-color: #007bff;
+  border: none;
+  transition: 0.3s;
+}
+
+.btn-primary:hover {
+  background-color: #0056b3;
+}
+
+.alert {
+  text-align: center;
+  padding: 10px;
+  font-size: 14px;
+  margin-bottom: 15px;
+}
+
+/* ================================
+   Footer Text & Links
+   ================================ */
+
+.footer-text {
+  text-align: center;
+  margin-top: 15px;
+  color: #333;
+}
+
+.footer-text a {
+  text-decoration: none;
+  color: #007bff;
+  font-weight: 500;
+}
+
+.footer-text a:hover {
+  text-decoration: underline;
+}
+
+/* ================================
+   Mobile Responsive
+   ================================ */
+
+@media (max-width: 480px) {
+  .auth-container {
+    width: 90%;
+    padding: 30px;
+  }
+}
